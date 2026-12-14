@@ -1,0 +1,27 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+.venv/
+venv/
+build/
+dist/
+.pytest_cache/
+.DS_Store
+
+# runtime data
+*.db
+*.sqlite
+*.sqlite3
+config.yaml
+/data/
+
+# exports
+*.csv.export
+recommendations_export.csv
+config.yaml
+__pycache__/
+.env
+config.yaml
+__pycache__/
+.env
